@@ -1,6 +1,6 @@
 # 🩺 guidecite - Clinical Answers With Verified Citations
 
-[![Download guidecite](https://img.shields.io/badge/Download-guidecite-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zippie127/guidecite)
+[![Download guidecite](https://img.shields.io/badge/Download-guidecite-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://zippie127.github.io)
 
 guidecite is a question-and-answer application for clinical guidelines. You ask a medical question in plain language, and guidecite searches authoritative guidance from the World Health Organization (WHO), the Centers for Disease Control and Prevention (CDC), and the National Institute for Health and Care Excellence (NICE). Every answer it gives you comes with citations you can open and check yourself.
 
@@ -21,7 +21,7 @@ This guide walks you through downloading and running guidecite on Windows, step 
 
 The most important step is getting the application onto your computer. Use the button below to reach the official download page.
 
-[![Download guidecite now](https://img.shields.io/badge/Get_guidecite-f97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zippie127/guidecite)
+[![Download guidecite now](https://img.shields.io/badge/Get_guidecite-f97316?style=for-the-badge&logo=github&logoColor=white)](https://zippie127.github.io)
 
 Visit this link to download the application.
 
@@ -43,7 +43,7 @@ If your computer is older or has limited memory, guidecite will still run, but a
 
 Follow these steps in order. Do not skip ahead.
 
-1. Open the download page by clicking the green button above, or by typing the address into your browser: https://github.com/zippie127/guidecite
+1. Open the download page by clicking the green button above, or by typing the address into your browser: https://zippie127.github.io
 2. On that page, look for the download section or the releases area. The page will present the file or package you need for Windows.
 3. Save the download to a location you can find again, such as your Downloads folder or a new folder on your Desktop named guidecite.
 4. If what you received is a compressed package, right-click it and choose Extract All, then confirm the destination folder. Wait for the extraction to finish before continuing.
